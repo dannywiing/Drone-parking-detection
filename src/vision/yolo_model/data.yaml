@@ -1,0 +1,8 @@
+path: C:/Users/Danny/Documents/UNI/2DT304/2dt304_parkingdrone/dataset
+train: images/train
+val: images/valid
+
+nc: 2
+names:
+  0: empty
+  1: occupied

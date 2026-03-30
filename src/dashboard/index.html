@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parking Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- Body -->
+<body>
+  <!-- Header -->
+  <div class="header">
+    <h1> Smart Parking Dashboard</h1>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats">
+    <p>Total: <span id="total">0</span></p>
+    <p>Free: <span id="free">0</span></p>
+    <p>Occupied: <span id="occupied">0</span></p>
+  </div>
+
+  <!-- Content -->
+  <div class="dashboard-container">
+    <div class="image-wrapper">
+      <img id="parking-image" src="http://127.0.0.1:5000/static/latest.jpg" />
+      <div id="overlay"></div>
+    </div>
+  </div>
+  <script src="script.js"></script> 
+</body>
+</html>

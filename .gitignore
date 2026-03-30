@@ -1,0 +1,7 @@
+src/data/images
+src/vision/__pycache__
+src/vision/weights
+src/vision/yolo_model/runs
+dataset
+yolo_env
+.ds_store

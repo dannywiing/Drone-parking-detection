@@ -1,0 +1,50 @@
+/* Style */
+body {
+  margin: 0;
+  background: #000000;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+}
+
+.header {
+  padding: 20px;
+  background: #292929;
+  font-size: 24px;
+  letter-spacing: 2px;
+}
+
+.dashboard-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+#parking-image {
+  max-width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.8);
+}
+
+#overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.stats {
+  text-align: center;
+  margin: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.stats p {
+  display: inline-block;
+  margin: 0 15px;
+}
